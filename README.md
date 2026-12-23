@@ -1,4 +1,8 @@
 **Lab Experiment 4: Bivariate Analysis for Sales Data using Power BI**
+```
+Name : R Santhiya
+Reg No : 212223230192
+```
 
 **Aim**
 
@@ -32,6 +36,7 @@ Import the Customers, Orders, Order Items, and Products datasets into Power BI.
 **4.Create DAX Measures**
 
 Create the following measures:
+```
     (i)Total Sales = SUMX(
         'Order Items',
         'Order Items'[quantity] *
@@ -41,7 +46,7 @@ Create the following measures:
     (ii)Total Orders =DISTINCTCOUNT(Orders[order_id])
     (iii) Total Quantity = SUM('Order Items'[quantity])
     (iv) Average Order Value = DIVIDE([Total Sales],[Total Orders])
-  
+```
 **5.Perform Bivariate Analysis**
 
     Category vs Sales: Use Category and [Total Sales] in a Column/Bar Chart.
@@ -70,7 +75,8 @@ Create the following measures:
     Analyze the results and identify useful business insights.      
 
 **Output**
+<img width="967" height="562" alt="image" src="https://github.com/user-attachments/assets/0c1e5abb-8f58-472e-860a-6fdf78880c25" />
 
 
 **Result**
-Thus, the sales data was successfully prepared and analyzed using Power BI. Bivariat
+Thus, the sales data was successfully prepared and analyzed using Power BI. 
